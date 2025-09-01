@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Thread-Clase4</string>
+    <string name="tvTitulo">Thread Descarga</string>
+    <string name="tvDescripcion">Para realizar la descarga del archivo, presione en el boton de la parte inferior y espera a que descargue al 100%</string>
+    <string name="btnDescargar">Descargar Archivos</string>
+    <string name="descarga_completada">Descarga completada</string>
+    <string name="tv_iniciando_descarga">Iniciando la descarga en breve...</string>
+</resources>
